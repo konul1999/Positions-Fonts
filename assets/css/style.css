@@ -1,0 +1,124 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5f5f5;
+}
+
+
+
+
+
+.position-demo {
+  position: relative;
+  width: 800px;
+  height: 100px;
+  margin: 80px auto;
+  border: 2px solid black;
+  border-radius: 10px;
+  background-color: #fff;
+}
+
+.yellow {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  right: 15px;
+  height: 70px;
+  background-color: yellow;
+}
+
+.blue {
+  position: absolute;
+  background-color: deepskyblue;
+  height: 30px;
+  width: 100px;
+  top: 35px;
+}
+
+.blue.one {
+  left: 100px;
+}
+
+.red {
+  position: absolute;
+  background-color: red;
+  height: 30px;
+  width: 30px;
+  top: 35px;
+  left: 220px;
+}
+
+.blue.two {
+  left: 300px;
+  width: 120px;
+}
+
+.blue.three {
+  left: 480px;
+  width: 90px;
+}
+
+.green-outline {
+  position: absolute;
+  right: 20px;
+  top: 30px;
+  width: 40px;
+  height: 40px;
+  border: 3px solid green;
+  background-color: yellow;
+}
+
+
+
+
+
+
+
+
+.form-box {
+  background-color: #8a2be2;
+  width: 400px;
+  padding: 40px 30px;
+  margin: 100px auto;
+  border-radius: 10px;
+  border: 2px solid black;
+  position: relative;
+  color: white;
+}
+
+.form-box h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-weight: 600;
+}
+
+.input-group {
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.input-group i {
+  position: absolute;
+  left: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #555;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 10px 10px 10px 35px;
+  font-size: 16px;
+  border: 2px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+}
+
+.input-group input:focus {
+  border-color: #8a2be2;
+}
